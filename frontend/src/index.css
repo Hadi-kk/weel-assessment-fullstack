@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #fff;
+  color: #111;
+}
+
+.background-logo-layout {
+  position: relative;
+  min-height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.background-logo {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 350px;
+  opacity: 0.5;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.centered-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100vw;
+  z-index: 1;
+}
+
+.centered-card > .ant-card {
+  width: 85vw;
+  max-width: 1400px;
+  min-height: 85vh;
+  background: rgba(255,255,255,0.6) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.centered-card > .ant-card > .ant-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0 !important;
+}
+
+.centered-card .ant-row {
+  flex: 1;
+  min-height: 100%;
+}
+
+.vertical-divider {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1px;
+  height: 100%;
+  background: rgba(0,0,0,0.08);
+  z-index: 2;
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .vertical-divider {
+    display: block;
+  }
+}
+
+.protected-header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 12px 24px;
+  z-index: 10;
+}
+
+.protected-header .ant-btn {
+  color: #bbb;
+  font-size: 13px;
+  border: none;
+  box-shadow: none;
+}
+
+
+
+
